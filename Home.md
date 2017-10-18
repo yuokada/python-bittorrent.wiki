@@ -62,3 +62,5 @@ Collecting bsddb3
     ----------------------------------------
 Command "python setup.py egg_info" failed with error code 1 in /private/var/folders/d9/8bnn6sfj32x6pv14t1k5hflw0000gq/T/pip-build-fTt1GE/bsddb3/
 ```
+
+[Hacking OS X’s Python dbhash and bsddb modules to work | Marc Abramowitz](http://marc-abramowitz.com/archives/2007/11/28/hacking-os-xs-python-dbhash-and-bsddb-modules-to-work/ "Hacking OS X’s Python dbhash and bsddb modules to work | Marc Abramowitz")
